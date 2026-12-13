@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Manugi ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle, #292319, #050505 75%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Georgia, serif;
+  color: #d9b65d;
+  overflow-x: hidden;
+  padding: 25px 12px;
+}
+
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 430px;
+}
+
+h2 {
+  letter-spacing: 4px;
+  font-size: 22px;
+  text-shadow: 0 0 15px #d9b65d;
+}
+
+.envelope {
+  width: 300px;
+  height: 200px;
+  position: relative;
+  margin: 55px auto 25px;
+  background: #171717;
+  border: 1px solid #c9a449;
+  border-radius: 5px;
+  cursor: pointer;
+  perspective: 800px;
+}
+
+.envelope-back {
+  position: absolute;
+  inset: 0;
+  background: #202020;
+}
+
+.flap {
+  position: absolute;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-left: 149px solid transparent;
+  border-right: 149px solid transparent;
+  border-top: 120px solid #b48a31;
+  transform-origin: top;
+  transition: transform 0.9s;
+  z-index: 5;
+}
+
+.seal {
+  position: absolute;
+  top: 83px;
+  left: 125px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffe49a, #a77918);
+  color: #382400;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  z-index: 6;
+  box-shadow: 0 0 20px #d9b65d;
+  transition: opacity .4s;
+}
+
+.front {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(140deg, #282828, #090909);
+  clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%);
+  z-index: 3;
+}
+
+.letter {
+  position: absolute;
+  width: 90%;
+  left: 5%;
+  bottom: 10px;
+  height: 170px;
+  background: #101010;
+  border: 1px solid #c9a449;
+  padding: 18px 10px;
+  transition: transform 1.2s, height 1s;
+  z-index: 2;
+  overflow: hidden;
+  opacity: 0;
+}
+
+.open .flap {
+  transform: rotateX(180deg);
+  z-index: 1;
+}
+
+.open .seal {
+  opacity: 0;
+}
+
+.open .letter {
+  opacity: 1;
+  height: 390px;
+  transform: translateY(-190px);
+  z-index: 4;
+}
+
+.open .front {
+  opacity: 0;
+}
+
+.card {
+  width: 100%;
+  background: linear-gradient(145deg,#1c1c1c,#050505);
+  border: 2px solid #c9a449;
+  border-radius: 12px;
+  padding: 22px 15px;
+  box-shadow: 0 0 25px #c9a44944;
+  display: none;
+  animation: fadeIn 2s ease;
+}
+
+.open .card {
+  display: block;
+}
+
+.card h1 {
+  color: #f5d477;
+  font-size: 27px;
+  text-shadow: 0 0 15px #d5aa45;
+}
+
+.card p {
+  color: #f4e9cc;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.card .signature {
+  color: #e8c66d;
+  font-size: 18px;
+  font-style: italic;
+}
+
+button {
+  background: linear-gradient(90deg,#9c741f,#f4d47c);
+  color: #100d05;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.hint {
+  color: #d9b65d;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.sparkle {
+  position: fixed;
+  pointer-events: none;
+  animation: fall 5s linear infinite;
+  color: gold;
+}
+
+@keyframes fall {
+  from { transform: translateY(-10vh) rotate(0); opacity: 1; }
+  to { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container" id="main">
+
+<h2>✨ A SPECIAL SURPRISE ✨</h2>
+
+<div class="envelope" id="envelope" onclick="openLetter()">
+
+  <div class="envelope-back"></div>
+
+  <div class="letter">
+    <div class="card">
+      <div style="font-size:30px">🎂 🌹</div>
+      <h1>Happy Birthday!</h1>
+      <h2 style="letter-spacing:2px">Manugi ❤️</h2>
+
+      <p>To My Special Girl,</p>
+
+      <p>
+      On your special day, I wish you endless happiness,
+      beautiful memories, and all the love your heart deserves.
+      </p>
+
+      <p>
+      May your smile always shine, your dreams come true,
+      and every day bring you a reason to be happy.
+      </p>
+
+      <p>
+      You are truly special. Never forget how wonderful you are.
+      </p>
+
+      <h2>Happy Birthday, Manugi! ❤️</h2>
+
+      <p class="signature">With Love 💛</p>
+      <div style="font-size:25px">✨ 💛 ✨</div>
+    </div>
+  </div>
+
+  <div class="flap"></div>
+  <div class="seal">♥</div>
+  <div class="front"></div>
+
+</div>
+
+<p class="hint" id="hint">TAP THE GOLDEN HEART TO OPEN 💌</p>
+
+<button onclick="openLetter()">OPEN YOUR SURPRISE ❤️</button>
+
+</div>
+
+<script>
+let opened = false;
+
+function openLetter() {
+  if (opened) return;
+  opened = true;
+
+  document.getElementById("envelope").classList.add("open");
+  document.getElementById("hint").innerText =
+    "A SPECIAL LETTER FOR MANUGI ❤️";
+
+  for (let i = 0; i < 35; i++) {
+    let sparkle = document.createElement("div");
+    sparkle.className = "sparkle";
+    sparkle.innerHTML = ["✨","♥","✦","💛"][i % 4];
+    sparkle.style.left = Math.random() * 100 + "vw";
+    sparkle.style.animationDelay = Math.random() * 4 + "s";
+    sparkle.style.fontSize = (12 + Math.random() * 15) + "px";
+    document.body.appendChild(sparkle);
+  }
+}
+</script>
+
+</body>
+</html>
